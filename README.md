@@ -1,5 +1,4 @@
 # EV CHARGING DASHBOARD 
-
 ---
 
 How to Operate the program 
