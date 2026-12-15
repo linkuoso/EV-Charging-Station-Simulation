@@ -1,5 +1,4 @@
 # EV CHARGING DASHBOARD 
----
 
 ## How to Operate the program 
 1. Open EV-Charging-Student-Program.cpp in VS Code or any IDE.
