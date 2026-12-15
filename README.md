@@ -8,11 +8,11 @@
 5. Paste the copied lines and click Visualize Results.
 6. Correct any calculation or status inconsistencies in your C++ program and try again.
 
-EDUCATIONAL SIMPLIFICATIONS
+## Simplifications
 Constant charger power, no energy losses, no battery charging taper.
 Dashboard parses printed results; it does NOT compile or execute C++.
 
-DESIGN RULES
+## Design Rules
 - The dashboard checks submitted values independently but never overwrites them.
 - A warning symbol appears beside inconsistent metrics and status.
 - The visualization is hidden until valid, complete data is submitted.
