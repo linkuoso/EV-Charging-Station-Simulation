@@ -13,6 +13,10 @@
 |---|---|
 |Current battery charge (%)|0–100|
 |Desired battery charge (%)|0–100|
+|Battery capacity (kWh)|Greater than 0|
+|Charging power (kW)|Greater than 0|
+|Time before departure (hr)|0 or greater|
+|Electricity price ($/kWh)|0 or greater|
 
 ## Simplifications
 Constant charger power, no energy losses, no battery charging taper.
