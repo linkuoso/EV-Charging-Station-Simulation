@@ -8,6 +8,12 @@
 5. Paste the copied lines and click Visualize Results.
 6. Correct any calculation or status inconsistencies in your C++ program and try again.
 
+## Valid Ranges 
+| Variable | Range |
+|---|---|
+|Current battery charge (%)|0–100|
+|Desired battery charge (%)|0–100|
+
 ## Simplifications
 Constant charger power, no energy losses, no battery charging taper.
 Dashboard parses printed results; it does NOT compile or execute C++.
