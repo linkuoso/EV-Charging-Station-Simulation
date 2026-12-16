@@ -1,12 +1,13 @@
 # EGR 126 Project — EV Charging Dashboard 
 
 ## Setup 
-1. Open EV-Charging-Student-Program.cpp in VS Code or any IDE.
-2. Run the program.
-3. After running the C++ program, copy the lines from BEGIN_DASHBOARD through END_DASHBOARD.
-4. Open EV_Charging_Dashboard.html in any modern browser (no internet needed).
-5. Paste the copied lines and click Visualize Results.
-6. Correct any calculation or status inconsistencies in your C++ program and try again.
+1. Download zip folder and extract. 
+2. Open EV-Charging-Student-Program.cpp in VS Code or any IDE.
+3. Run the program.
+4. After running the C++ program, copy the lines from BEGIN_DASHBOARD through END_DASHBOARD.
+5. Open EV_Charging_Dashboard.html in any modern browser (no internet needed).
+6. Paste the copied lines and click Visualize Results.
+7. Correct any calculation or status inconsistencies in your C++ program and try again.
 
 ## Valid Ranges 
 | Variable | Range |
