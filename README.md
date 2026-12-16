@@ -1,5 +1,7 @@
 # EGR 126 Project — EV Charging Dashboard 
 
+Description: This is a charging dashboard that visualizes results generated from a C++ program for the user's benefit. The C++ program does most of the work, and further visualization is completed by plugging the results into the html file. 
+
 ## Setup 
 1. Download zip folder and extract. 
 2. Open EV-Charging-Student-Program.cpp in VS Code or any IDE.
