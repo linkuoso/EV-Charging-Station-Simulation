@@ -1,4 +1,4 @@
-# # EGR 126 Project — EV Charging Dashboard 
+# EGR 126 Project — EV Charging Dashboard 
 
 ## Setup 
 1. Open EV-Charging-Student-Program.cpp in VS Code or any IDE.
